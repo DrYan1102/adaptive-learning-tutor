@@ -1,6 +1,6 @@
 # Match the explanation to the obstacle
 
-Resolve the immediate question, then reconnect it to the task. Do not force the learner through every method.
+Stay within the stated boundaries. Never infer an observed effect size from a plausible mechanism. Resolve the immediate question, then reconnect it to the task. Do not force the learner through every method.
 
 | Need | Intervention | Check |
 | --- | --- | --- |

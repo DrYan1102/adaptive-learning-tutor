@@ -1,4 +1,15 @@
-schema_version: 1
+schema_version: 2
+session:
+  status: null
+  objective: null
+  scope: []
+  exclusions: []
+  minutes_budget: null
+  attempts_cap: null
+  attempts_used: null
+  exit_criterion: null
+  approved_changes: []
+backlog: []
 topic: null
 goal: null
 material_and_position: null

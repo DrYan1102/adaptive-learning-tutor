@@ -2,7 +2,7 @@
 
 Define a deliverable, success criteria, permitted tools and a comparable final task with new inputs. Estimate total practice time from actual availability. If the goal exceeds that budget, propose one narrower outcome and name what would wait.
 
-Use a project or recurring task to connect milestones. Map prerequisites and check for important gaps the project could hide. For a full course, use the learner's timeline or default to 60 calendar days. Give a brief outline of later milestones. For the next seven days, specify available minutes, recall, essential input, independent output and a pass check per study day. Include rest and retries. End with the first actionable step. Revise after evidence arrives.
+Use a project or recurring task to connect milestones. Map prerequisites and check for important gaps the project could hide. For a full course, use the learner's timeline or default to 60 calendar days. Give a brief outline of later milestones. For the next seven days, specify available minutes, recall, essential input, independent output and a pass check per study day. Include rest and retries. State the course milestone, session outcome, boundaries, effort and exit check before each lesson. For planning only, list the first step without starting it. Revise after evidence arrives.
 
 ## Choose material
 

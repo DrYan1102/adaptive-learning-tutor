@@ -1,5 +1,7 @@
 # Find the starting point
 
+Count each probe against the announced cap. When no attempts remain, state uncertainty and stop.
+
 1. Look for the skill, real use case, prior experience, available time and constraints. Ask one compact question covering only critical gaps. If the learner cannot specify a goal, propose a concrete outcome they can revise.
 2. Use an existing attempt if available. Otherwise set one representative task that fits a few minutes. Specify what to submit and stop. A complete beginner may need a worked example with different inputs first. Mark any help.
 3. Identify what the attempt demonstrates and the most consequential gap. Distinguish an observation from a guess about its cause. If two causes fit, vary a single condition to separate them.

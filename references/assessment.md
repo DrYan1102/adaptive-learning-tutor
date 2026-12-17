@@ -4,7 +4,7 @@ Set observable criteria and permitted tools before testing. Prefer an external r
 
 Present the task, constraints and submission format only. Stop before hints, solution headings, worked reasoning or answer keys. If help is requested, switch to practice and label the attempt assisted. Never grade missing work.
 
-After submission, compare the response with the stated goal. Evaluate the reasoning separately from the answer. Identify the decisive evidence, correct any error and test again with a new case. Keep the following dimensions distinct:
+After submission, compare the response with the stated goal. Evaluate the reasoning separately from the answer. Identify the decisive evidence, correct the error and close if a stopping condition applies. Use a fresh case only if already agreed and within budget. Keep the following dimensions distinct:
 
 - Assistance: independent, hint, demonstration, full solution or tool-assisted.
 - Timing: immediate or delayed, with the actual interval if known.

@@ -11,7 +11,9 @@ for city, amount in orders:
     totals[city] = amount
 ```
 
-Tutor — Trace the value stored for A after the first and third orders. What should the third order do to the earlier value?
+Tutor — We will fix one repeated-key bug in five minutes with one trace. No libraries or additional tests. We finish after feedback on the trace.
+
+Task 1/1 — Trace the value stored for A after the first and third orders. What should the third order do to the earlier value?
 
 > Learner — It replaces 3 with 2. I need to add the new amount to the previous total, using zero if the key is missing.
 
@@ -22,8 +24,10 @@ for city, amount in orders:
 assert totals == {"A": 5, "B": 4}
 ```
 
-Tutor — Your change handles both a first visit and a repeat visit. The trace was a hint. Try the next task without referencing this code.
+Tutor — Your change handles both a first visit and a repeat visit. The trace was a hint. Independent transfer is still untested.
 
-## Next check
+Session complete.
+
+## Optional future task · only when requested
 
 Group refunds by customer. Include repeated names, a negative adjustment and empty input. Write your own expected results before running the code. An assistant should distinguish a submitted assertion from an observed test run.

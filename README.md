@@ -2,13 +2,19 @@
 
 [![skills.sh](https://skills.sh/b/DrYan1102/adaptive-learning-tutor)](https://skills.sh/DrYan1102/adaptive-learning-tutor) · [简体中文](README.zh-CN.md) · [Release notes](CHANGELOG.md) · MIT
 
-Turn a goal into one small task. Try it, get feedback on the exact point of difficulty, then check what you can do on your own.
+Know where today's lesson ends before you start. Each session names the goal, scope, time estimate and exercise cap. A wrong answer never buys you a surprise extra test.
 
-> “I have ten minutes. Teach me to tell whether a price increase worked. No textbook.”
+> Learner — I have ten minutes. Help me tell whether a price increase worked.
 >
-> A café sold 200 drinks at $4 last Friday and 170 at $5 this Friday. What changed in revenue? What can you tell the owner about the decision?
+> Tutor — Today we will separate what sales tell us about revenue from what we need to know about profit. No pricing models. Allow ten minutes and up to two tasks. Stop sooner if you can already make that distinction.
+>
+> Task 1/2 — A café sold 200 drinks at $4 last Friday and 170 at $5 this Friday. What can you report to the owner?
 
-The tutor waits for an attempt. If you infer profit from sales alone, it introduces cost data and asks you to revise your claim. A later task changes the setting to check whether the distinction carries over. [See the full exchange](examples/economics.md).
+The tutor waits. If you infer profit from sales, the second task adds costs. Feedback on the last task ends the lesson. [Read the exchange](examples/economics.md).
+
+## Session boundaries in v1.1.0
+
+Quick questions get direct answers. In a lesson, probes, revisions and variations count toward the cap. The tutor asks before adding a topic or extending the budget. You decide when to revisit parked ideas. Prior snapshots remain usable with missing fields treated as unknown. Time estimates are approximate. Without reliable timing, the tutor uses the task cap and your updates.
 
 ## Install
 
@@ -38,14 +44,16 @@ Use the language you prefer. The tutor can explain in one language and run a rol
 
 ```mermaid
 flowchart TD
-  A["Goal or saved record"] --> B["Try a small task"]
-  B --> C{"What did the attempt show?"}
-  C -->|Missing foundation| D["Study a worked example"]
-  C -->|Partial success| E["Revise with one cue"]
-  D --> B
-  E --> B
-  C -->|Independent success| F["Try a new setting"]
-  F --> G["Record evidence and next review"]
+  A["Set goal and limits"] --> B["Attempt and feedback"]
+  B --> C{"Goal, cap or stop reached?"}
+  C -->|Yes| D["Summarize and stop"]
+  C -->|No| E{"Expand scope?"}
+  E -->|No| B
+  E -->|Yes| F{"Explain cost and await consent"}
+  F -->|Agree| G["Update limits and keep prior usage"]
+  F -->|Decline| H["Park the topic"]
+  G --> B
+  H --> B
 ```
 
 The seven guides cover [diagnosis](references/diagnosis.md), [planning](references/curriculum.md), [teaching](references/teaching.md), [practice](references/practice.md), [assessment](references/assessment.md), [review](references/review.md) and [handoff](references/state.md). A full course defaults to 60 days. Adjust the horizon or use just one exercise. Only the next week gets a detailed schedule by default.

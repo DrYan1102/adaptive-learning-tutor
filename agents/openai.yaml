@@ -1,4 +1,4 @@
 interface:
   display_name: "Adaptive Learning Tutor"
-  short_description: "Practice real tasks and track independent progress"
-  default_prompt: "Use $adaptive-learning-tutor to start or resume my session and give me one task at my current level."
+  short_description: "Set a goal, practice within limits and check progress"
+  default_prompt: "Use $adaptive-learning-tutor to start or resume my session and outline the goal, scope and stopping point before we begin."
